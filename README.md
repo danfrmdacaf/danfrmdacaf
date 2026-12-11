@@ -1,6 +1,6 @@
 # Daniel Chidi
 
-Computing student at Leeds Beckett. Most of what I build sits where software meets markets: trading systems, data pipelines and the tooling around them.
+Computing student at Leeds Beckett. Most of what I build sits around where software meets markets: trading systems, data pipelines and the tooling around them.
 
 **Projects**
 
@@ -13,4 +13,4 @@ Computing student at Leeds Beckett. Most of what I build sits where software mee
 
 Currently working towards prop firm funding, and studying for security certifications on the side.
 
-Away from the screen: basketball, the gym and making music. I produce and play a few instruments.
+I also do: basketball, the gym and making music. I produce and play a few instruments.
